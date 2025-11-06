@@ -1,0 +1,77 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1762320173543,704,HTTP Request - Retailer Details,401,Unauthorized,Thread Group 1-1,text,false,"Test failed: code expected to equal /
+
+****** received  : [[[401]]]
+
+****** comparison: [[[200]]]
+
+/",1009,342,2,2,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,154,0,86
+1762320173543,154,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-1,text,true,,425,171,2,2,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,154,0,86
+1762320173699,548,HTTP Request - Retailer Details-1,401,Unauthorized,Thread Group 1-1,text,false,,584,171,2,2,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,548,0,481
+1762320174872,144,HTTP Request - Homepage,200,OK,Thread Group 1-1,text,true,,2641,306,2,2,https://retailer.ifarmer.asia/api/v1/homepage,53,0,0
+1762320174872,53,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-1,text,true,,407,153,2,2,http://retailer.ifarmer.asia/api/v1/homepage,53,0,0
+1762320174925,91,HTTP Request - Homepage-1,200,OK,Thread Group 1-1,text,true,,2234,153,2,2,https://retailer.ifarmer.asia/api/v1/homepage,91,0,0
+1762320174572,699,HTTP Request - Retailer Details,200,OK,Thread Group 1-2,text,true,,3586,372,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,113,0,58
+1762320174572,113,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-2,text,true,,425,186,3,3,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,113,0,58
+1762320174686,585,HTTP Request - Retailer Details-1,200,OK,Thread Group 1-2,text,true,,3161,186,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,584,0,195
+1762320175461,354,HTTP Request - Retailer Details,200,OK,Thread Group 1-3,text,true,,6260,372,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,104,0,52
+1762320175461,104,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-3,text,true,,425,186,3,3,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,104,0,52
+1762320175566,249,HTTP Request - Retailer Details-1,200,OK,Thread Group 1-3,text,true,,5835,186,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,249,0,124
+1762320176015,2,Debug Sampler,200,OK,Thread Group 1-1,text,true,,315,0,3,3,null,0,0,0
+1762320176389,158,HTTP Request - Homepage,200,OK,Thread Group 1-2,text,true,,2641,336,3,3,https://retailer.ifarmer.asia/api/v1/homepage,56,0,0
+1762320176389,56,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-2,text,true,,407,168,3,3,http://retailer.ifarmer.asia/api/v1/homepage,56,0,0
+1762320176446,101,HTTP Request - Homepage-1,200,OK,Thread Group 1-2,text,true,,2234,168,3,3,https://retailer.ifarmer.asia/api/v1/homepage,101,0,0
+1762320176727,148,HTTP Request - Homepage,200,OK,Thread Group 1-3,text,true,,2641,336,3,3,https://retailer.ifarmer.asia/api/v1/homepage,57,0,0
+1762320176727,58,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-3,text,true,,407,168,3,3,http://retailer.ifarmer.asia/api/v1/homepage,57,0,0
+1762320176785,90,HTTP Request - Homepage-1,200,OK,Thread Group 1-3,text,true,,2234,168,3,3,https://retailer.ifarmer.asia/api/v1/homepage,90,0,0
+1762320177226,1,Debug Sampler,200,OK,Thread Group 1-2,text,true,,339,0,4,4,null,0,0,0
+1762320177281,339,HTTP Request - Retailer Details,200,OK,Thread Group 1-4,text,true,,2471,372,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,109,0,53
+1762320177281,109,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-4,text,true,,425,186,3,3,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,109,0,53
+1762320177395,225,HTTP Request - Retailer Details-1,200,OK,Thread Group 1-4,text,true,,2046,186,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,225,0,124
+1762320177625,1,Debug Sampler,200,OK,Thread Group 1-3,text,true,,339,0,3,3,null,0,0,0
+1762320178255,377,HTTP Request - Retailer Details,200,OK,Thread Group 1-5,text,true,,4747,372,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,115,0,54
+1762320178255,115,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-5,text,true,,425,186,3,3,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,115,0,54
+1762320178371,261,HTTP Request - Retailer Details-1,200,OK,Thread Group 1-5,text,true,,4322,186,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,260,0,145
+1762320178618,153,HTTP Request - Homepage,200,OK,Thread Group 1-4,text,true,,2641,336,3,3,https://retailer.ifarmer.asia/api/v1/homepage,58,0,0
+1762320178618,59,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-4,text,true,,407,168,3,3,http://retailer.ifarmer.asia/api/v1/homepage,58,0,0
+1762320178677,94,HTTP Request - Homepage-1,200,OK,Thread Group 1-4,text,true,,2234,168,3,3,https://retailer.ifarmer.asia/api/v1/homepage,94,0,0
+1762320178533,354,HTTP Request - Retailer Details,200,OK,Thread Group 1-6,text,true,,2481,372,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,110,0,55
+1762320178533,110,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-6,text,true,,425,186,3,3,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,110,0,55
+1762320178644,243,HTTP Request - Retailer Details-1,200,OK,Thread Group 1-6,text,true,,2056,186,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,243,0,134
+1762320179197,0,Debug Sampler,200,OK,Thread Group 1-4,text,true,,339,0,4,4,null,0,0,0
+1762320179381,346,HTTP Request - Retailer Details,200,OK,Thread Group 1-7,text,true,,2499,372,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,104,0,52
+1762320179381,104,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-7,text,true,,425,186,3,3,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,104,0,52
+1762320179486,241,HTTP Request - Retailer Details-1,200,OK,Thread Group 1-7,text,true,,2074,186,3,3,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,241,0,126
+1762320179684,144,HTTP Request - Homepage,200,OK,Thread Group 1-5,text,true,,2641,336,3,3,https://retailer.ifarmer.asia/api/v1/homepage,54,0,0
+1762320179684,55,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-5,text,true,,407,168,3,3,http://retailer.ifarmer.asia/api/v1/homepage,54,0,0
+1762320179739,89,HTTP Request - Homepage-1,200,OK,Thread Group 1-5,text,true,,2234,168,3,3,https://retailer.ifarmer.asia/api/v1/homepage,89,0,0
+1762320179801,151,HTTP Request - Homepage,200,OK,Thread Group 1-6,text,true,,2641,336,3,3,https://retailer.ifarmer.asia/api/v1/homepage,59,0,0
+1762320179801,59,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-6,text,true,,407,168,3,3,http://retailer.ifarmer.asia/api/v1/homepage,59,0,0
+1762320179860,92,HTTP Request - Homepage-1,200,OK,Thread Group 1-6,text,true,,2234,168,3,3,https://retailer.ifarmer.asia/api/v1/homepage,92,0,0
+1762320180082,0,Debug Sampler,200,OK,Thread Group 1-5,text,true,,339,0,3,3,null,0,0,0
+1762320180319,147,HTTP Request - Homepage,200,OK,Thread Group 1-7,text,true,,2641,336,3,3,https://retailer.ifarmer.asia/api/v1/homepage,58,0,0
+1762320180319,58,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-7,text,true,,407,168,3,3,http://retailer.ifarmer.asia/api/v1/homepage,58,0,0
+1762320180377,89,HTTP Request - Homepage-1,200,OK,Thread Group 1-7,text,true,,2234,168,3,3,https://retailer.ifarmer.asia/api/v1/homepage,89,0,0
+1762320180746,0,Debug Sampler,200,OK,Thread Group 1-6,text,true,,339,0,3,3,null,0,0,0
+1762320181230,0,Debug Sampler,200,OK,Thread Group 1-7,text,true,,340,0,3,3,null,0,0,0
+1762320181205,452,HTTP Request - Retailer Details,200,OK,Thread Group 1-8,text,true,,2481,372,2,2,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,107,0,54
+1762320181205,107,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-8,text,true,,425,186,2,2,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,107,0,54
+1762320181313,344,HTTP Request - Retailer Details-1,200,OK,Thread Group 1-8,text,true,,2056,186,2,2,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,344,0,115
+1762320181484,331,HTTP Request - Retailer Details,200,OK,Thread Group 1-9,text,true,,2483,372,2,2,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,110,0,55
+1762320181484,110,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-9,text,true,,425,186,2,2,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,110,0,55
+1762320181597,218,HTTP Request - Retailer Details-1,200,OK,Thread Group 1-9,text,true,,2058,186,2,2,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,218,0,118
+1762320182076,145,HTTP Request - Homepage,200,OK,Thread Group 1-9,text,true,,2641,336,3,3,https://retailer.ifarmer.asia/api/v1/homepage,56,0,0
+1762320182076,56,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-9,text,true,,407,168,3,3,http://retailer.ifarmer.asia/api/v1/homepage,56,0,0
+1762320182132,89,HTTP Request - Homepage-1,200,OK,Thread Group 1-9,text,true,,2234,168,3,3,https://retailer.ifarmer.asia/api/v1/homepage,89,0,0
+1762320182480,234,HTTP Request - Homepage,200,OK,Thread Group 1-8,text,true,,2641,336,3,3,https://retailer.ifarmer.asia/api/v1/homepage,54,0,0
+1762320182480,54,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-8,text,true,,407,168,3,3,http://retailer.ifarmer.asia/api/v1/homepage,54,0,0
+1762320182534,180,HTTP Request - Homepage-1,200,OK,Thread Group 1-8,text,true,,2234,168,3,3,https://retailer.ifarmer.asia/api/v1/homepage,180,0,0
+1762320183015,1,Debug Sampler,200,OK,Thread Group 1-8,text,true,,339,0,3,3,null,0,0,0
+1762320183298,1,Debug Sampler,200,OK,Thread Group 1-9,text,true,,339,0,2,2,null,0,0,0
+1762320183125,331,HTTP Request - Retailer Details,200,OK,Thread Group 1-10,text,true,,2467,372,1,1,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,110,0,57
+1762320183125,110,HTTP Request - Retailer Details-0,301,Moved Permanently,Thread Group 1-10,text,true,,425,186,1,1,http://retailer.ifarmer.asia/api/v1/retailers/retailer_details,110,0,57
+1762320183236,220,HTTP Request - Retailer Details-1,200,OK,Thread Group 1-10,text,true,,2042,186,1,1,https://retailer.ifarmer.asia/api/v1/retailers/retailer_details,220,0,115
+1762320183791,151,HTTP Request - Homepage,200,OK,Thread Group 1-10,text,true,,2641,336,1,1,https://retailer.ifarmer.asia/api/v1/homepage,56,0,0
+1762320183791,56,HTTP Request - Homepage-0,301,Moved Permanently,Thread Group 1-10,text,true,,407,168,1,1,http://retailer.ifarmer.asia/api/v1/homepage,56,0,0
+1762320183847,95,HTTP Request - Homepage-1,200,OK,Thread Group 1-10,text,true,,2234,168,1,1,https://retailer.ifarmer.asia/api/v1/homepage,95,0,0
+1762320184583,1,Debug Sampler,200,OK,Thread Group 1-10,text,true,,340,0,1,1,null,0,0,0
